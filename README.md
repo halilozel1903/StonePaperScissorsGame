@@ -8,7 +8,9 @@
 
 Rock paper scissors against the computer, for iPhone and iPad. The first side with five points wins the match.
 
-<!-- shots -->
+| A round | Against the opponent that learns |
+| :---: | :---: |
+| <img src="docs/screenshots/round.png" width="220" alt="A round"> | <img src="docs/screenshots/match.png" width="220" alt="Against the opponent that learns"> |
 
 ## Features
 
